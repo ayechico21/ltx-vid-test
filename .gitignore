@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.dist-info/
+*.venv/
+.env
+.venv/
+
+LTX-Video/
+
+# Outputs / renders (keep dirs via .gitkeep)
+renders/scenes/*
+!renders/scenes/.gitkeep
+renders/story/*
+!renders/story/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store

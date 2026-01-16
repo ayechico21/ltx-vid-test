@@ -1,0 +1,9 @@
+{
+    "scene_id": "scene_01",
+    "duration_sec": 5,
+    "fps": 10,
+    "frames": 50,
+    "seed": 67847,
+    "prompt_file": "scene_01.txt",
+    "output": "scene_01.mp4"
+}
